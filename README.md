@@ -44,6 +44,7 @@ Pythonを用いてデータ取得・翻訳・記録までを自動化する仕�
 [外部API] → [Requests/Pandas] → [Gemini API (翻訳)] → [Google Sheets]
                                      ↓
                              (失敗時のフォールバック翻訳)
+---
 
 ## 🎯 学習・開発の目的
 
