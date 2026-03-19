@@ -186,9 +186,9 @@ else:
 # Gemini翻訳
 # -----------------------------
 
-# 1. 先に翻訳結果の入れ物を用意し、まずキャッシュ（過去の記録）を探す
+# 1. 先に翻訳結果の入れ物を用意し、まずキャッシュ
 translated_text = None
-sheet_quote = spreadsheet.worksheet("今日の名言") # 先にシートを開く
+sheet_quote = spreadsheet.worksheet("今日の名言") 
 
 cached = None
 
@@ -198,7 +198,6 @@ if quote_text:
 if cached:
     translated_text = cached
     print("::notice::キャッシュ翻訳を使用")
-
 else:
     print("::notice::キャッシュ無し")
 
@@ -210,9 +209,9 @@ if not translated_text and quote_text:
         prompt = f"""次の英語を自然な日本語に翻訳してください。
 {quote_text}
 """
-
+        
         response_ai = client_ai.models.generate_content(
-        　 model="gemini-2.5-flash",
+            model="gemini-2.5-flash",
             contents=prompt
         )
 
@@ -222,7 +221,6 @@ if not translated_text and quote_text:
 
     except Exception as e:
         print(f"::warning::AI翻訳失敗 {e}")
-
 # -----------------------------
 # バックアップ翻訳
 # -----------------------------
