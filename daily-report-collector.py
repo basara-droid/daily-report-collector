@@ -212,7 +212,7 @@ if not translated_text and quote_text:
 """
 
         response_ai = client_ai.models.generate_content(
-            model="gemini-2.0-flash",
+        　 model="gemini-2.5-flash",
             contents=prompt
         )
 
