@@ -30,7 +30,7 @@ def fetch_json_with_retry(url, retries=3, timeout=10):
     return None
 
 # -----------------------------
-# バックアップ翻訳（LibreTranslate）
+# バックアップ翻訳（MyMemory）
 # -----------------------------
 
 def backup_translate(text):
